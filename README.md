@@ -2,6 +2,15 @@
 
 > O conhecimento é a chave para a liberdade.
 
+## Download
+
+[**Baixar CRYPT 2539 — v1.0.0 (Windows)**](https://github.com/alexcesupa/CRYPT-2539/releases/tag/v1.0.0)
+
+Baixe o arquivo ZIP, extraia seu conteúdo e execute o arquivo .exe.
+
+Não é necessário instalar o GameMaker.
+ 
+
 ## Sobre o jogo
 
 CRYPT 2539 é um serious game 2D desenvolvido no GameMaker com o objetivo de ensinar conceitos de criptografia por meio de desafios interativos, combinando aventura narrativa, furtividade e pixel art retrofuturista.
