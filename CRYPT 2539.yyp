@@ -1,0 +1,49 @@
+{
+  "$GMProject":"v1",
+  "%Name":"CRYPT 2539",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":0,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2026.0.0.16",
+  },
+  "name":"CRYPT 2539",
+  "resources":[
+    {"id":{"name":"fnt_interface","path":"fonts/fnt_interface/fnt_interface.yy",},},
+    {"id":{"name":"obj_game","path":"objects/obj_game/obj_game.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"scr_crypto","path":"scripts/scr_crypto/scr_crypto.yy",},},
+    {"id":{"name":"spr_bg_armazem","path":"sprites/spr_bg_armazem/spr_bg_armazem.yy",},},
+    {"id":{"name":"spr_bg_cela","path":"sprites/spr_bg_cela/spr_bg_cela.yy",},},
+    {"id":{"name":"spr_bg_comunicacoes","path":"sprites/spr_bg_comunicacoes/spr_bg_comunicacoes.yy",},},
+    {"id":{"name":"spr_bg_corredor","path":"sprites/spr_bg_corredor/spr_bg_corredor.yy",},},
+    {"id":{"name":"spr_bg_menu","path":"sprites/spr_bg_menu/spr_bg_menu.yy",},},
+    {"id":{"name":"spr_cesar","path":"sprites/spr_cesar/spr_cesar.yy",},},
+    {"id":{"name":"spr_retrato_cesar","path":"sprites/spr_retrato_cesar/spr_retrato_cesar.yy",},},
+    {"id":{"name":"spr_soldado","path":"sprites/spr_soldado/spr_soldado.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
